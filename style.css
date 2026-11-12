@@ -438,3 +438,10 @@ footer p:first-child {
         transition: none !important;
     }
 }
+
+@media (max-width: 800px) {
+    .hero {
+        content: url("img/hero-mobile.jpg");
+        height: auto;
+    }
+}
